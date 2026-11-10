@@ -75,6 +75,14 @@ const shareConfig = {
       accent: '#0c97ceff'
     },
     {
+      title: 'Game tuổi thơ',
+      description: 'Chơi game java tuổi thơ',
+      url: 'https://gametuoitho.toandn9x.workers.dev',
+      type: 'url',
+      tag: 'Code',
+      accent: '#c5227cff'
+    },
+    {
       title: 'ảnh QR',
       description: 'Ảnh QR donate',
       url: './resources/qr_tech.JPG',
