@@ -43,6 +43,14 @@ const shareConfig = {
       accent: '#c5227cff'
     },
     {
+      title: 'Thiệp cưới',
+      description: 'Tạo thiệp cưới online',
+      url: 'https://thiepcuoi.toandn9x.workers.dev/',
+      type: 'url',
+      tag: 'Code',
+      accent: '#c5227cff'
+    },
+    {
       title: 'Bot tải video',
       description: 'Bot telegram tải video đa nền tảng không logo',
       url: 'https://t.me/douyin_download_bot',
