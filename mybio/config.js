@@ -43,9 +43,25 @@ const shareConfig = {
       accent: '#c5227cff'
     },
     {
+      title: 'Game tuổi thơ',
+      description: 'Chơi game java tuổi thơ',
+      url: 'https://gametuoitho.toandn9x.workers.dev',
+      type: 'url',
+      tag: 'Code',
+      accent: '#c5227cff'
+    },
+    {
       title: 'Thiệp cưới',
       description: 'Tạo thiệp cưới online',
       url: 'https://thiepcuoi.toandn9x.workers.dev/',
+      type: 'url',
+      tag: 'Code',
+      accent: '#c5227cff'
+    },
+    {
+      title: 'Xem tin nhắn thu hồi',
+      description: 'Xem tn người khác đã thu hồi trên zalo và messenger',
+      url: 'https://github.com/toandn9x/unsend-message',
       type: 'url',
       tag: 'Code',
       accent: '#c5227cff'
@@ -81,14 +97,6 @@ const shareConfig = {
       type: 'url',
       tag: 'Code',
       accent: '#0c97ceff'
-    },
-    {
-      title: 'Game tuổi thơ',
-      description: 'Chơi game java tuổi thơ',
-      url: 'https://gametuoitho.toandn9x.workers.dev',
-      type: 'url',
-      tag: 'Code',
-      accent: '#c5227cff'
     },
     {
       title: 'ảnh QR',
