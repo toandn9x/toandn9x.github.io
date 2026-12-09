@@ -75,6 +75,14 @@ const shareConfig = {
       accent: '#550916ff'
     },
     {
+      title: 'Bot nhắc nhở',
+      description: 'Nhắc lịch, nhắc gia hạn subscriptions',
+      url: 'https://telegram.me/qltc_toandn_bot',
+      type: 'url',
+      tag: 'Code',
+      accent: '#550916ff'
+    },
+    {
       title: 'Bot tạo PDF từ ảnh',
       description: 'Bot telegram cung cấp công cụ chuyển ảnh thành PDF nhanh chóng',
       url: 'https://telegram.me/tracuugia_bot',
