@@ -27,6 +27,14 @@ const shareConfig = {
       accent: '#22c55e'
     },
     {
+      title: 'Mua hàng để nuôi tôi',
+      description: 'Giới thiệu sản phẩm, săn deal soppe',
+      url: 'https://sale.toandn62.workers.dev/',
+      type: 'url',
+      tag: 'Code',
+      accent: '#22c55e'
+    },
+    {
       title: 'Chùa online',
       description: 'Cho ai thích đi chùa nhưng lười',
       url: 'https://toandn9x.github.io/chua-online/',
